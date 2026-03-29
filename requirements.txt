@@ -1,0 +1,32 @@
+﻿fastapi
+uvicorn
+pydantic
+python-multipart
+email-validator
+
+# ML / Data
+numpy
+scikit-learn==1.6.1
+pandas
+joblib
+
+# API calls
+requests
+httpx
+
+# AWS
+boto3
+
+# Auth / Security
+python-jose
+passlib[bcrypt]
+
+# Environment variables
+python-dotenv
+
+# Image processing (for disease detection)
+Pillow
+google-genai
+
+# Optional (if needed later)
+aiofiles
